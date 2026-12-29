@@ -38,6 +38,7 @@ button:hover{border-color:currentColor}
 .top{padding-top:clamp(28px,6vh,72px)}
 .top .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:24px clamp(28px,8vw,120px);align-items:center}
 .top p{margin-top:24px}
+.top p+p{margin-top:0}
 .eye{overflow:visible}
 .eye path,.eye circle{fill:none;stroke:currentColor;stroke-width:3.6;stroke-linecap:round;stroke-dasharray:.1 8.2}
 .eye .iris{stroke:var(--hot)}
