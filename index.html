@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DREAMS at EPFL</title>
+<meta name="claude:search" content="Website of DREAMS, a student research project of the EPFL AI Team that wants to decode dreams from EEG recordings. A short introduction with a moving dotted drawing, and a menu that opens three more pages: the work so far, the future plan and the contacts. The pages go from pale rose to dark night, with a soft monospaced font. Also: project website, brain decoding, EEG to video.">
+<meta name="description" content="A research project of the EPFL AI Team that wants to decode dreams from EEG recordings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sono:wght,MONO@200..800,0..1&display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="screen">
+<nav aria-label="Main">
+  <a href="index.html" class="mono" aria-current="page">DREAMS</a>
+  <a href="work.html">Work so far</a><a href="plan.html">Future plan</a><a href="contact.html">Contact</a>
+</nav>
+<main class="two">
+  <h1>Can we read what someone sees in a dream?</h1>
+  <div>
+    <p>DREAMS stands for Decoding Representations of Experience Across Mental States. It is a research project of the EPFL AI Team, and our objective is to decode dreams starting from EEG recordings.</p>
+    <p>In 2013 <a href="https://doi.org/10.1126/science.1234330">Horikawa and colleagues</a> predicted part of what people saw in their dreams with fMRI. We use EEG instead, which is cheap and portable, so in the future it could also be useful for the mass market.</p>
+  </div>
+</main>
+<div class="sky"><canvas id="sky" role="img" aria-label="Dots that move like brain signals and slowly gather into dream images: a door in front of the moon, a whale above the roofs, a tree bent by the wind."></canvas><button id="pause" type="button">Pause</button></div>
+</div>
+<script src="dots.js"></script>
+</body>
+</html>
