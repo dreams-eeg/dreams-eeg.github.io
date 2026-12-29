@@ -30,7 +30,7 @@
   <div class="block two" style="margin-top:28px">
     <div>
       <h3>The right video is often in the first five out of 102</h3>
-      <p>Two people watched about 1,100 videos of three seconds while their EEG was recorded. The model learned from 1,000 of them. Then we gave it the EEG of one of the other 102, and it had to order all 102 videos from the most to the least likely. The bars show how often the right one was in the first five. Each of these 102 videos was shown 24 times, and we averaged the EEG to reduce the noise.</p>
+      <p>We used the <a href="https://doi.org/10.1038/s41597-026-08751-6">EEG Moments</a> dataset, and here we look at two of its people, who watched about 1,100 videos of three seconds. The model learned from the EEG of 1,000 of them. Then we gave it the EEG of one of the other 102, and it had to order all 102 videos from the most to the least likely. The bars show how often the right one was in the first five. Each of these 102 videos was shown 24 times, and we averaged the EEG to reduce the noise.</p>
     </div>
     <div class="bars" style="--c:var(--hot)">
       <div><span>Person 1</span><i style="--w:36">36%</i></div>
@@ -42,7 +42,7 @@
   <div class="block">
     <div class="two">
       <h3>Most of it happens in the first second</h3>
-      <p>The model mostly reads the reaction to a video that appears. A slower signal stays after that, and we found it again in four more people with a score of 0.58, but it could still be the tail of the first reaction.</p>
+      <p>This is also on EEG Moments. The model mostly reads the reaction to a video that appears. A slower signal stays after that, and we found it again in the other four people of the dataset with a score of 0.58, but it could still be the tail of the first reaction.</p>
     </div>
     <div class="chart"><svg id="time" role="img" aria-label="Score over the three seconds of the video for two people. It rises to about 0.75 after a quarter of a second, falls to about 0.6 after one second and slowly goes down to about 0.53."></svg></div>
     <p class="note read" id="read">A score of 1 means that the right video always comes first, and 0.5 is guessing. Move over the chart to read the values.</p>
@@ -51,14 +51,14 @@
   <div class="block two" style="align-items:center">
     <div>
       <h3>Sixteen electrodes at the back of the head are almost enough</h3>
-      <p>In the first second they score 0.728, and all 127 together score 0.734. This is good news for a small headset, but the recordings come from a laboratory and we added part of this comparison after seeing the first results, so it has to be repeated.</p>
+      <p>We tested this on all six people of EEG Moments. In the first second the sixteen electrodes score 0.728, and all 127 together score 0.734. This is good news for a small headset, but the recordings come from a laboratory and we added part of this comparison after seeing the first results, so it has to be repeated.</p>
     </div>
     <div class="head"><svg id="head" viewBox="-140 -150 280 295" role="img" aria-label="Map of 127 electrodes seen from above, with the 16 at the back of the head marked."></svg></div>
   </div>
 
   <div class="block two">
     <h3>With a TV series it did not work</h3>
-    <p>On CineBrain, where people watch a TV series inside an MRI scanner, the model was no better than guessing: 0.51 and 0.50 in two people. We do not know yet how much of this comes from the scanner and how much from the series.</p>
+    <p>On the <a href="https://arxiv.org/abs/2503.06940">CineBrain</a> dataset, where people watch a TV series inside an MRI scanner, the model was no better than guessing: 0.51 and 0.50 in two people. We do not know yet how much of this comes from the scanner and how much from the series.</p>
   </div>
 </div></section>
 
@@ -66,7 +66,7 @@
   <h2>Imagining a video</h2>
   <div class="block two" style="margin-top:28px">
     <h3>There is a first sign, and it is very faint</h3>
-    <p>Here 20 people watched a clip and then played it again in their mind. A model that is trained on watching and tested on imagining is just above guessing. The clip had finished a moment before, so it may be reading a trace of the video, and we cannot call it imagination yet.</p>
+    <p>We used the <a href="https://arxiv.org/abs/2610.13120">PAIR</a> dataset, where 20 people watched a clip and then played it again in their mind. A model that is trained on watching and tested on imagining is just above guessing. The clip had finished a moment before, so it may be reading a trace of the video, and we cannot call it imagination yet.</p>
   </div>
   <div class="rows" id="rows" style="margin-top:28px"></div>
   <p class="note" style="margin-top:14px">The dashed line is guessing (0.5) and each line is the 95% interval over the 20 people. The model has to find the right clip among 47.</p>
@@ -79,7 +79,7 @@
 </main>
 
 <footer><div class="in block note" style="margin-top:0">
-  <p>These results are ours, they are preliminary and nobody has reviewed them yet. The recordings were made and shared by other groups: <a href="https://doi.org/10.1038/s41597-026-08751-6">EEG Moments</a> for the short videos, <a href="https://arxiv.org/abs/2503.06940">CineBrain</a> for the TV series and <a href="https://arxiv.org/abs/2610.13120">PAIR</a> for the imagined clips.</p>
+  <p>These results are ours, they are preliminary and nobody has reviewed them yet. The recordings were made and shared by the authors of the three datasets.</p>
 </div></footer>
 <script src="work.js"></script>
 </body>
